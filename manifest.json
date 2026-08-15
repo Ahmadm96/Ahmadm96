@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Multi Link Opener",
+  "version": "1.0",
+  "description": "Open multiple links at once from a pasted list.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs"]
+}
