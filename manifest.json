@@ -1,10 +1,27 @@
 {
   "manifest_version": 3,
-  "name": "Multi Link Opener",
+  "name": "Prospect Finder",
   "version": "1.0",
-  "description": "Open multiple links at once from a pasted list.",
+  "description": "Find prospect emails and phone numbers via your Lusha or Cognism account, on LinkedIn or in bulk.",
   "action": {
     "default_popup": "popup.html"
   },
-  "permissions": ["tabs"]
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/in/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://api.lusha.com/*",
+    "https://app.cognism.com/*"
+  ]
 }

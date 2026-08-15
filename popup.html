@@ -1,16 +1,47 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta charset="utf-8" />
   <style>
-    body { width: 300px; padding: 10px; font-family: sans-serif; }
-    textarea { width: 100%; height: 150px; }
-    button { width: 100%; margin-top: 8px; padding: 8px; cursor: pointer; }
+    body { width: 420px; padding: 10px; font-family: sans-serif; font-size: 13px; }
+    textarea { width: 100%; height: 100px; box-sizing: border-box; font-family: monospace; font-size: 12px; }
+    .hint { color: #666; font-size: 11px; margin: 4px 0 8px; }
+    .row { display: flex; gap: 8px; }
+    button { padding: 8px; cursor: pointer; }
+    #runBtn { flex: 1; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 12px; }
+    th, td { border-bottom: 1px solid #eee; padding: 4px; text-align: left; word-break: break-word; }
+    th { color: #666; font-weight: 600; }
+    .status-ok { color: #147a3d; }
+    .status-err { color: #b3261e; }
+    #summary { margin-top: 8px; font-size: 11px; color: #666; }
+    #settingsLink { display: block; margin-top: 8px; font-size: 11px; text-align: right; }
   </style>
 </head>
 <body>
-  <p>Paste one link per line:</p>
-  <textarea id="links" placeholder="https://example.com&#10;https://example2.com"></textarea>
-  <button id="openBtn">Open All Links</button>
+  <p>Paste one lead per line. Any of these formats work:</p>
+  <p class="hint">
+    <code>https://www.linkedin.com/in/jane-doe</code><br />
+    <code>jane@acme.com</code><br />
+    <code>Jane Doe, Acme Inc</code>
+  </p>
+  <textarea id="leads" placeholder="https://www.linkedin.com/in/jane-doe&#10;Jane Doe, Acme Inc&#10;jane@acme.com"></textarea>
+
+  <div class="row">
+    <button id="runBtn">Find contacts</button>
+    <button id="exportBtn" disabled>Export CSV</button>
+  </div>
+
+  <div id="summary"></div>
+  <table id="resultsTable" style="display:none">
+    <thead>
+      <tr><th>Lead</th><th>Email</th><th>Phone</th></tr>
+    </thead>
+    <tbody id="resultsBody"></tbody>
+  </table>
+
+  <a id="settingsLink" href="#">Provider &amp; API key settings</a>
+
   <script src="popup.js"></script>
 </body>
 </html>
