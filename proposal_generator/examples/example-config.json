@@ -1,0 +1,221 @@
+{
+  "agencyName": "CARMA",
+  "client": {
+    "name": "Meridian Robotics"
+  },
+  "proposal": {
+    "title": "Media Monitoring & Intelligence",
+    "subtitle": "From Visibility to Intelligence: Partnering to Strengthen Meridian Robotics' Global Reputation and Leadership Across the Advanced Manufacturing Landscape.",
+    "badge": "Technical Proposal",
+    "date": "September 1st, 2026"
+  },
+  "sections": [
+    {
+      "type": "divider",
+      "number": "01",
+      "title": "Delivering\nWhat Matters",
+      "description": "**CARMA** transforms communications intelligence into strategic actions that help **Meridian Robotics** strengthen its global positioning, understand stakeholder perceptions, benchmark competitor performance, measure communications impact, and reinforce its leadership across the advanced manufacturing landscape."
+    },
+    {
+      "type": "intro",
+      "headline": "We have a clear understanding of **Meridian Robotics'** brief and a proven model to deliver it",
+      "bullets": [
+        "CARMA recognizes that achieving Meridian Robotics' strategic communications objectives requires more than tracking media coverage. It requires actionable intelligence that transforms conversations, competitor activity, and industry developments into informed reputation and business decisions.",
+        "CARMA is committed to delivering accurate, timely, and meaningful insights that enable Meridian Robotics to strengthen its brand positioning, protect and enhance its reputation, and demonstrate leadership across robotics, automation, and advanced manufacturing.",
+        "By combining advanced technology with expert human analysis, CARMA will provide Meridian Robotics with a comprehensive view of its media performance, competitive landscape, key industry narratives, and stakeholder sentiment across North America, Europe, and Asia-Pacific."
+      ]
+    },
+    {
+      "type": "iconGrid",
+      "sectionLabel": "Media Monitoring and Social Listening",
+      "headline": "Media content completeness across North America and key global markets in **English, Spanish, and 105+ languages** with the ability to adjust topics, themes, and audiences...",
+      "columns": [
+        {
+          "icon": "print",
+          "title": "Print",
+          "body": "Comprehensive monitoring of print publications across North America, ensuring accurate capture of Meridian Robotics related coverage."
+        },
+        {
+          "icon": "broadcast",
+          "title": "Broadcast",
+          "body": "Real-time monitoring of television and radio coverage related to Meridian Robotics.",
+          "bullets": ["CNBC, Bloomberg TV, Fox Business", "NPR, Marketplace, Bloomberg Radio"]
+        },
+        {
+          "icon": "online",
+          "title": "Online",
+          "body": "Global online monitoring captures digital coverage referencing Meridian Robotics news websites, online publications, blogs, and digital portals worldwide."
+        },
+        {
+          "icon": "social",
+          "title": "Social Media",
+          "body": "360º social media monitoring of Meridian Robotics, across X, YouTube and LinkedIn including:",
+          "bullets": ["Posts, tags, or discussions related to Meridian Robotics' keywords & topics.", "Official and verified accounts", "Hashtags, trends, and viral content"]
+        }
+      ]
+    },
+    {
+      "type": "pillars",
+      "sectionLabel": "Custom AI",
+      "headline": "Built on **scientifically-structured** data, **contextual** analysis and **verified** insight.",
+      "highlightIndex": 2,
+      "items": [
+        { "icon": "target", "title": "AI Sentiment", "body": "Organization-level classification. Multi-entity awareness. A precise read per brand." },
+        { "icon": "layers", "title": "AI Relevancy", "body": "Priority themes, messages, and voices that carry the most weight." },
+        { "icon": "check", "title": "AI Labelling", "body": "Auto-discovers people, themes, products, and events for your project." },
+        { "icon": "message", "title": "AI Summaries", "body": "Tailored context in seconds with customizable AI summary prompts." },
+        { "icon": "bell", "title": "AI Briefings", "body": "Daily and weekly AI summaries tuned to corporate, competitive, or spokesperson angles." }
+      ]
+    },
+    {
+      "type": "team",
+      "sectionLabel": "Partnership, Not Passwords",
+      "headline": "For **Meridian Robotics**, we deploy a dedicated four-person account team, ensuring consistent delivery of high-impact monitoring, analysis, and insights aligned with your communications objectives.",
+      "members": [
+        {
+          "name": "Alex Rivera",
+          "role": "Associate Director",
+          "icon": "briefcase",
+          "bullets": ["Tech channel lead", "Oversees project launch and overall program success"]
+        },
+        {
+          "name": "Jordan Lee",
+          "role": "Senior Account Manager",
+          "icon": "chart",
+          "bullets": ["Leads service delivery, ensuring SLA compliance", "Main point of contact for responsiveness and continuity"]
+        },
+        {
+          "name": "Sam Okafor",
+          "role": "Insights Expert",
+          "icon": "trending",
+          "bullets": ["Develops analytical frameworks and interprets data", "Translates data into strategic recommendations"]
+        },
+        {
+          "name": "Priya Nair",
+          "role": "AI Expert",
+          "icon": "ai",
+          "bullets": ["Implements and optimizes AI-powered workflows", "Ensures scalable, high-accuracy analysis"]
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "headline": "Global reach, **local understanding**",
+      "subhead": "Comprehensive coverage paired with deep context to help clients evaluate PR and communications",
+      "stats": [
+        { "value": "24", "label": "Offices" },
+        { "value": "700+", "label": "Employees" },
+        { "value": "105+", "label": "Languages" }
+      ],
+      "callouts": [
+        { "title": "Worldwide Hours", "body": "Working across your time zone." },
+        { "title": "Client Support", "body": "Real people. Real responses." }
+      ]
+    },
+    {
+      "type": "logos",
+      "headline": "Trusted by 3,500+ organizations",
+      "body": "CARMA partners with leading government, financial, technology, and private-sector organizations across global markets. Below is a selection of clients relevant to Meridian Robotics' technology and manufacturing landscape:",
+      "logos": ["Samsung", "Cisco", "Panasonic", "Kaspersky", "Huawei", "Vodafone", "Western Digital", "Anghami", "TikTok", "Johnson Controls", "Etisalat", "Omantel"]
+    },
+    {
+      "type": "awards",
+      "sectionLabel": "Background & Experience",
+      "stats": [
+        { "value": "31", "label": "Total AMEC Awards\nwon in 2025, a record win for CARMA" },
+        { "value": "3", "label": "Consecutive years named\nLarge Consultancy of the Year" }
+      ],
+      "description": "The AMEC Awards is a global awards programme for communications measurement. Since 2012, CARMA's work has won numerous AMEC awards recognizing our expertise in delivering communications insights that help clients demonstrate impact.",
+      "items": [
+        "Measurement for a Single Event or Campaign",
+        "Large Consultancy of the Year",
+        "Step Change Award",
+        "Most Impactful Client Recommendations",
+        "Best Use of Integrated Communication Research",
+        "Innovation Award for New Measurement Methodologies",
+        "Best Use of Frameworks",
+        "Best Multi-Market Reporting"
+      ]
+    },
+    {
+      "type": "feeTable",
+      "headline": "Meridian Robotics' requirements and Fee Structure: **Media Monitoring & Social Listening** – Content Completeness",
+      "rows": [
+        {
+          "service": "Online Monitoring\n\nPrint Monitoring\n\nBroadcast & Radio Monitoring\n\nSocial Media Curated Monitoring",
+          "description": [
+            "CARMA delivers true content completeness, capturing earned media across open web, print, broadcast radio and social platforms through a hybrid AI and human-led approach that eliminates blind spots.",
+            "Smart filtering, manual validation, and advanced archiving ensure accurate, high-integrity data across all markets, languages, and media types."
+          ],
+          "scope": [
+            "Online (US) – Up to 25K results per month",
+            "Print (US) – Up to 2K results per month",
+            "Broadcast & Radio (US) – Up to 1K results per month",
+            "Social monitoring across X, YouTube, LinkedIn – Up to 1.5K results per month"
+          ],
+          "fee": "USD 5,100 / Month"
+        }
+      ]
+    },
+    {
+      "type": "feeTable",
+      "headline": "Meridian Robotics' requirements and Fee Structure: **Custom AI & Reporting**",
+      "rows": [
+        {
+          "service": "NOOR AI",
+          "description": [
+            "NOOR AI is CARMA's proprietary intelligence and reporting engine, transforming large volumes of Meridian Robotics-related media and social content into structured, decision-ready insights.",
+            "Each weekly report explains what happened, why it matters, and potential implications for Meridian Robotics' communications and reputation strategy."
+          ],
+          "scope": ["Unlimited reports", "Faster turnaround of insights", "Narrative trends & sentiment analysis", "Risk indicators"],
+          "fee": "Included",
+          "rowH": 1.8
+        },
+        {
+          "service": "Insight Platform",
+          "description": ["CARMA's Insight Portal delivers a complete, intelligence-driven view of the media landscape through smart filtering, accurate data capture, and instant AI-powered dashboards."],
+          "scope": ["Unlimited users", "Advanced AI-powered media intelligence", "Continuous monitoring & data integrity"],
+          "fee": "Included",
+          "rowH": 1.4
+        },
+        {
+          "service": "Daily Automated Newsletter",
+          "description": ["A concise, intelligence-led summary of the most relevant media coverage delivered directly to stakeholders' inboxes."],
+          "scope": ["Unlimited users", "Unlimited newsletter scheduling"],
+          "fee": "Included",
+          "rowH": 1.3
+        }
+      ]
+    },
+    {
+      "type": "investmentSummary",
+      "headline": "Total Investment for the Proposed Scope of Work",
+      "items": [
+        { "num": "1", "deliverable": "Media Monitoring", "detail": "Online, Print, Broadcast and Social media (Automated & Curated)", "rowH": 0.85 },
+        { "num": "2", "deliverable": "Custom AI & Reporting", "detail": "Periodic NOOR AI-generated analysis, dashboards and newsletters", "rowH": 0.85 },
+        { "num": "3", "deliverable": "Partnership", "detail": "Account management & support", "rowH": 0.7 }
+      ],
+      "totals": [
+        { "label": "Total Investment (USD)\nexcluding sales tax", "value": "USD 5,100" }
+      ],
+      "periodLabel": "12 Month Investment",
+      "periodLines": [
+        { "value": "USD 61,200" },
+        { "value": "Included", "italic": true },
+        { "value": "Included", "italic": true },
+        { "value": "USD 61,200" }
+      ],
+      "notes": ["This proposal is valid for 90 days from the date of submission", "All fees are exclusive of applicable sales tax."]
+    }
+  ],
+  "closing": {
+    "message": "**CARMA** looks forward to partnering with **Meridian Robotics** to provide more than media monitoring. By delivering **greater** visibility, **deeper** intelligence, and **continuous** strategic support, we **empower** higher-quality outcomes and more **effective** institutional communications.",
+    "contact": {
+      "name": "Jamie Chen",
+      "title": "Senior Business Development Executive",
+      "phones": ["Office: +1 212 555 0148", "Mobile: +1 917 555 0199"],
+      "email": "jamie.chen@carma.com"
+    },
+    "copyright": "Copyright © 2026 CARMA International Inc. All Rights Reserved."
+  }
+}
